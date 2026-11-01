@@ -8,7 +8,7 @@
 I'm <a href="https://www.linkedin.com/in/afifataskeen"><b>Afifa</b></a>, a Computer Science (Artificial Intelligence) student interested in software development and building solutions that make everyday tasks simpler.
 
 **Projects**
-- **Adaptive AAC Platform** *(in development)*: An Augmentative and Alternative Communication platform to support communication for children with cerebral palsy.
+- **Adaptive AAC Platform**: An Augmentative and Alternative Communication platform to support communication for children with cerebral palsy.
 - **Complaint Management System**: A web application for submitting, managing, and tracking complaints.
 
 <b>Let's connect!</b>
